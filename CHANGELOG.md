@@ -5,6 +5,22 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.8.129] - 2026-12-07
+
+### Changed
+
+- Updated hve-core dependency pin to `1dcc9d3` (1dcc9d3cf6b7366d4a4bed9a789f623e67894d93).
+
+### Consumer install
+
+Pin to this version:
+
+```powershell
+apm install "sohamda/hve-squad#v0.8.129"
+```
+
+[0.8.129]: https://github.com/sohamda/hve-squad/releases/tag/v0.8.129
+
 ## [0.8.128] - 2026-12-06
 
 ### Changed

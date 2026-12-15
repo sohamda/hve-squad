@@ -1,5 +1,5 @@
 name: hve-squad
-version: 0.8.132
+version: 0.8.133
 description: APM package for hve-core and squad together
 author: Peter-N91
 # Which agent platforms to deploy to.
@@ -9,69 +9,20 @@ targets:
 - copilot
 dependencies:
   apm: 
-    - microsoft/hve-core/.github/agents/agentic-workflows.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/backlog-grooming.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/data-science-engineering/data-science-engineering-coach.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/dependency-reviewer.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/design-thinking/dt-coach.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/design-thinking/dt-learning-tutor.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/engagement-reporting/engagement-report-generator.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/engagement-reporting/subagents/council-arbiter.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/engagement-reporting/subagents/council-critic.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/engagement-reporting/subagents/engagement-report-reviewer.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/engagement-reporting/subagents/outlook-drafter.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/experimental/hve-demo-material.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/agents/issue-triage.agent.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/instructions/ci-owned-validation.instructions.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/instructions/dependency-feeds.instructions.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/instructions/design-thinking/dt-coach-telemetry.instructions.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/instructions/docusaurus-edits.instructions.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/instructions/hve-core/licensing-posture.instructions.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/instructions/pull-request.instructions.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/instructions/shared/coaching-patterns.instructions.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/instructions/shared/content-policy-citation.instructions.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/instructions/shared/telemetry-overlay.instructions.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/instructions/skill-security-model.instructions.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/instructions/workflows.instructions.md#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/data-science-engineering/analysis-authoring#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/data-science-engineering/data-catalog#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/data-science-engineering/data-science-engineering-foundation#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/data-science-engineering/dataops#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/data-science-engineering/evaluation-design#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/data-science-engineering/feasibility#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/data-science-engineering/ml-experimentation#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/data-science-engineering/synth-data-generate#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/design-thinking/demo-setup#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/design-thinking/dt-coaching-foundation#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/design-thinking/dt-curriculum#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/design-thinking/dt-figma-export#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/design-thinking/dt-methods#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/design-thinking/dt-rpi-integration#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/design-thinking/ux-artifacts#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/design-thinking/ux-coaching#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/engagement-reporting/engagement-report-conventions#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/engagement-reporting/engagement-report-council-critique#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/engagement-reporting/engagement-reporting#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/experimental/caveman#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/experimental/copilot-otel-metrics#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/experimental/cspell-config#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/experimental/customer-card-render#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/experimental/demo-video#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/experimental/hve-demo-material#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/experimental/hve-slides#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/experimental/mural#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/experimental/tts-voiceover#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/experimental/video-to-gif#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/experimental/vscode-playwright#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/installer/hve-core-installer#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/security/owasp-docker#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/session-log-canvas-update#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/setup-local-dev#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/shared/backlog-templates#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/shared/disclaimer-language#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/shared/planner-identity#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/shared/telemetry-foundations#35cda9b22393efe80333de26155ae32bba919536
-    - microsoft/hve-core/.github/skills/shared/untrusted-content-boundary#35cda9b22393efe80333de26155ae32bba919536
+    - microsoft/hve-core/.github/agents/agentic-workflows.agent.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/agents/backlog-grooming.agent.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/agents/issue-triage.agent.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/instructions/ci-owned-validation.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/instructions/content-policy-citation.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/instructions/dependency-feeds.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/instructions/docusaurus-edits.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/instructions/licensing-posture.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/instructions/pull-request.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/instructions/python-skills.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/instructions/skill-security-model.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/instructions/workflows.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/skills/session-log-canvas-update#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/skills/setup-local-dev#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
     - Peter-N91/hve-squad/squad-src/.github/agents/squad/squad-asbuilt-author.agent.md
     - Peter-N91/hve-squad/squad-src/.github/agents/squad/squad-azure-architect.agent.md
     - Peter-N91/hve-squad/squad-src/.github/agents/squad/squad-azure-diagnose.agent.md

@@ -1,5 +1,5 @@
 name: hve-squad
-version: 0.8.133
+version: 0.8.134
 description: APM package for hve-core and squad together
 author: Peter-N91
 # Which agent platforms to deploy to.
@@ -9,20 +9,20 @@ targets:
 - copilot
 dependencies:
   apm: 
-    - microsoft/hve-core/.github/agents/agentic-workflows.agent.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/agents/backlog-grooming.agent.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/agents/issue-triage.agent.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/instructions/ci-owned-validation.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/instructions/content-policy-citation.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/instructions/dependency-feeds.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/instructions/docusaurus-edits.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/instructions/licensing-posture.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/instructions/pull-request.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/instructions/python-skills.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/instructions/skill-security-model.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/instructions/workflows.instructions.md#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/skills/session-log-canvas-update#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
-    - microsoft/hve-core/.github/skills/setup-local-dev#388c482e0e7eb8c4a24e667d3f56e2e7103d3d62
+    - microsoft/hve-core/.github/agents/agentic-workflows.agent.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/agents/backlog-grooming.agent.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/agents/issue-triage.agent.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/instructions/ci-owned-validation.instructions.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/instructions/content-policy-citation.instructions.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/instructions/dependency-feeds.instructions.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/instructions/docusaurus-edits.instructions.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/instructions/licensing-posture.instructions.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/instructions/pull-request.instructions.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/instructions/python-skills.instructions.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/instructions/skill-security-model.instructions.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/instructions/workflows.instructions.md#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/skills/session-log-canvas-update#2defa0f541265fde3db0172f1d2303ed0268db61
+    - microsoft/hve-core/.github/skills/setup-local-dev#2defa0f541265fde3db0172f1d2303ed0268db61
     - Peter-N91/hve-squad/squad-src/.github/agents/squad/squad-asbuilt-author.agent.md
     - Peter-N91/hve-squad/squad-src/.github/agents/squad/squad-azure-architect.agent.md
     - Peter-N91/hve-squad/squad-src/.github/agents/squad/squad-azure-diagnose.agent.md
